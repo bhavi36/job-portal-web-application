@@ -28,6 +28,7 @@ public class LoginServlet extends HttpServlet{
 			
 			HttpSession session = req.getSession();
 			session.setAttribute("user", user);
+			session.setAttribute("role", user.getRole());
 			
 			if(user.getRole().equals("ADMIN")) {
 				resp.sendRedirect("admin_dashboard.jsp");

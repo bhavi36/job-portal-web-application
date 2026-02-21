@@ -9,7 +9,8 @@
 <body>
 	This is admin dashboard
 	<h1>Welcome Admin</h1>
-	
+	<a href="add_job.jsp">Add Job</a>
+	<a href="viewApplicants">View Applicants</a>
 	<a href="logout">LogOut</a>
 </body>
 </html>

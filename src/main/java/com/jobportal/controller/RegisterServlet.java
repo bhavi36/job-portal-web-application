@@ -20,12 +20,18 @@ public class RegisterServlet extends HttpServlet{
 		String name = req.getParameter("name");
 		String email = req.getParameter("email");
 		String password = req.getParameter("password");
+		String role = req.getParameter("role");
 		
 		User user = new User();
 		user.setName(name);
 		user.setEmail(email);
 		user.setPassword(password);
-		user.setRole("USER");
+		
+		if(role==null) {
+			role="USER";
+		}
+		
+		user.setRole(role);
 		
 		UserDAO userDAO = new UserDAO();
 		
